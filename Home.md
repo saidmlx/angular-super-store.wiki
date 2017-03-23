@@ -1,0 +1,1 @@
+it`s a peoject mockup for angular 2
